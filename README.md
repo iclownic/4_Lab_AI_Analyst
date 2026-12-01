@@ -22,5 +22,15 @@ The assistant includes three main features:
 - `google-genai`
 
 ## Project Files
-- `4_Lab_Pashkevych_IK33.ipynb` – Jupyter Notebook containing the assistant's implementation and testing.
+- `4_Lab_Pashkevych_IK33.ipynb` – [Open Notebook](./4_Lab_Pashkevych_IK33.ipynb). – Jupyter Notebook containing the assistant's implementation and testing.
 - `prompts.md` – documentation of the prompts used in the project.
+
+## Installation and Usage
+1. Open the notebook `4_Lab_Pashkevych_IK33.ipynb` in [Google Colab](https://colab.research.google.com/).
+2. Install the required libraries by running the installation cell.
+3. Obtain an API key from [Google AI Studio](https://aistudio.google.com/apikey).
+4. In Google Colab, open **Secrets** and add a secret named `GEMINI_API_KEY` with your API key as its value. Enable notebook access to this secret.
+5. Upload the required CSV dataset files when prompted by the notebook.
+6. Run the notebook cells in order to load the data, connect to the Gemini model, and use the assistant's features.
+
+**Note:** The API key should be stored in Google Colab Secrets and must not be shared or uploaded to GitHub.
